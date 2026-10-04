@@ -1,7 +1,7 @@
 <template>
-  <div ref="element" data-component="Icon" :data-category="category" :data-name="name">
+  <span ref="element" data-component="Icon" :data-category="category" :data-name="name">
     <Icon />
-  </div>
+  </span>
 </template>
 
 <script lang="ts" setup>
@@ -18,7 +18,7 @@ type Props = {
 
 const { category = 'UI', name, size = '100%', color = 'inherit' } = defineProps<Props>();
 
-const element = useTemplateRef<HTMLDivElement>('element');
+const element = useTemplateRef<HTMLSpanElement>('element');
 
 const iconCache = new Map<string, Component>();
 
