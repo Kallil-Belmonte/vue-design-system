@@ -26,7 +26,6 @@ export default defineConfig({
             name: 'chromium',
             provider: 'playwright',
           },
-          setupFiles: ['.storybook/vitest.setup.ts'],
         },
       },
     ],
